@@ -1,0 +1,288 @@
+a{
+    text-decoration: none;
+    color:white;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    transition: color 0.3s ease;
+}
+.menu :hover{
+    color: #D4AF6A;;
+}
+.menu:active{
+    color:#D4AF6A;
+}
+header{
+padding:20px 40px;
+background-color: #17243a;
+    
+}
+.logo a{
+    color:white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.accueil{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 85%;
+    margin: 60px auto;
+}
+.Presentation{
+    flex:1;
+    max-width: 650px;
+}
+.Presentation p{
+    margin-top: 25px;
+    line-height:1.7;
+}
+.photo{
+    flex:1;
+}
+.photo img{
+    width:100%;
+    max-width: 350px;
+    border-radius:15px;
+    margin-right: 50px;
+}
+body{
+    background-color: #f5f0e8;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+footer {
+    color: #17243a;
+    text-align: center;
+    line-height: 1;
+    margin-top: 60px; 
+}
+footer a{
+color: #17243a;
+text-decoration: none;
+}
+
+footer a:hover{
+    color:#9A6B16;
+}
+body{
+    background-color: #f5f0e8;
+    font-family: Arial,sans-serif;
+    color:#17243a;
+    margin:0;
+}
+.parcours{
+    text-align:center;
+    font-size: 32px;
+    color:#17243a;
+    margin-top:50px;
+    margin-bottom:40px;
+}
+.formation{
+    width:85%;
+    margin:0 auto;
+}
+.carte{
+    background-color: transparent;
+    padding:20px 0;
+    border-radius:0 ;
+    box-shadow: none;
+    margin-bottom: 20px;
+    border-bottom:1px solid #D8CDBB
+}
+.version{
+    padding:20px 0;
+    margin-bottom:20px;
+    border-bottom: 1px solid #D8CDBB;
+    padding-top:10px;
+}
+.version h4{
+    color:#9A6B16;
+    font-size:18px;
+    margin-bottom: 10px;
+}
+ul{
+    list-style:none;
+    padding:0;
+}
+.poubelle{
+    color:#17243a;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.compétences{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+    max-width:850px;
+    margin:30px auto;
+    grid-auto-rows: 150px;
+}
+
+.categorie{
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.8);
+    text-align: center;
+}
+
+.titre-skills{
+    font-size:24px;
+    margin-left:10px;
+}
+.categorie h2{
+    color:#17243a;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.outils{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    margin-top:10px;
+}
+
+.outils span{
+    background-color: #f5f0e8;
+    color:#17243a;
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.titre-profil {
+    text-align: center;
+    color: #17243A;
+    font-size: 32px;
+    margin: 50px 0 40px;
+}
+
+.profil {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.qualite, .langues, .loisirs, .carriere {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.carriere {
+    grid-column: 1 / 3;
+}
+
+.profil h2{
+    color:#9A6B16;
+    font-size:21px;
+    margin-bottom:18px;
+}
+.qualite , .langues{
+    height: 135px;
+}
+
+@media screen and (max-width:768px) {
+    header{
+        padding:15px;
+    }
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+    .logo a{
+        font-size:24px;
+    }
+    .menu{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:15px;
+    }
+    .menu a{
+        font-size:15px;
+    }
+    .accueil {
+        flex-direction: column;
+        width: 90%;
+        gap: 25px;
+        margin: 35px auto;
+        text-align: center;
+    }
+
+    .Presentation {
+        width: 100%;
+        max-width: none;
+    }
+
+    .Presentation h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .Presentation h2 {
+        font-size: 20px;
+    }
+
+    .photo {
+        flex: none;
+        width: 200px;
+    }
+
+    .photo img {
+        width: 100%;
+        height: auto;
+    }
+       .competences {
+    grid-template-columns: repeat(2, 1fr);
+    width: 70%;
+    gap: 10px;
+}
+
+.categorie {
+    padding: 12px 6px;
+    box-sizing: border-box;
+    margin:10px;
+}
+
+.categorie h2 {
+    font-size: 16px;
+}
+
+.outils {
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.outils span {
+    font-size: 12px;
+    padding: 6px 9px;
+}
+.profil{
+    width: 90%;
+    margin:30px auto;
+    box-sizing:border-box;
+}
+.langues{
+   height: auto;
+   min-height: 0;
+   overflow: visible;
+}
+.loisirs{
+    margin-top: -15px;
+}
+}
