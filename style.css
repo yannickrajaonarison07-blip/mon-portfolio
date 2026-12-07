@@ -249,14 +249,16 @@ ul{
     }
        .competences {
     grid-template-columns: repeat(2, 1fr);
-    width: 85%;
-    gap: 5px;
+    width: 90%;
+    gap: 15px;
+    grid-auto-rows: auto;
+    align-items: start;
 }
 
 .categorie {
-    padding: 12px 6px;
+    padding: 18px 8px;
     box-sizing: border-box;
-    margin:10px;
+    margin:0;
 }
 
 .categorie h2 {
