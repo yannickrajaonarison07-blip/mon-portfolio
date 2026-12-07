@@ -249,8 +249,8 @@ ul{
     }
        .competences {
     grid-template-columns: repeat(2, 1fr);
-    width: 70%;
-    gap: 10px;
+    width: 85%;
+    gap: 5px;
 }
 
 .categorie {
@@ -276,6 +276,7 @@ ul{
     width: 90%;
     margin:30px auto;
     box-sizing:border-box;
+    align-items: start;
 }
 .langues{
    height: auto;
@@ -290,4 +291,5 @@ ul{
     min-height: 0;
     overflow: visible;
 }
+
 }
