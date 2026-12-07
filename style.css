@@ -285,4 +285,9 @@ ul{
 .loisirs{
     margin-top: -15px;
 }
+.qualite{
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+}
 }
